@@ -5,6 +5,8 @@ import { useEffect } from 'react'
 export function useScrollReveal() {
   useEffect(() => {
     const targets = document.querySelectorAll('.reveal')
+    // A partir daqui o JS controla a entrada; antes disso tudo fica visível.
+    document.documentElement.classList.add('reveal-ready')
 
     if (typeof IntersectionObserver === 'undefined') {
       targets.forEach((el) => el.classList.add('visible'))
@@ -23,6 +25,9 @@ export function useScrollReveal() {
     )
     targets.forEach((el) => observer.observe(el))
 
-    return () => observer.disconnect()
+    return () => {
+      observer.disconnect()
+      document.documentElement.classList.remove('reveal-ready')
+    }
   }, [])
 }

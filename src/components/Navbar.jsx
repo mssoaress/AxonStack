@@ -17,6 +17,7 @@ export default function Navbar() {
   const [activeId, setActiveId] = useState('')
   const drawerRef = useRef(null)
   const toggleRef = useRef(null)
+  const progressRef = useRef(null)
 
   // Estado "rolado" da navbar (vidro). Só atualiza o React quando o valor muda.
   useEffect(() => {
@@ -31,6 +32,31 @@ export default function Navbar() {
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  // Progresso de leitura: o CSS cuida disso com animation-timeline. Sem suporte,
+  // atualiza a barra no máximo uma vez por quadro.
+  useEffect(() => {
+    if (window.CSS?.supports?.('animation-timeline: scroll()')) return undefined
+    const bar = progressRef.current
+    if (!bar) return undefined
+    let rafId = 0
+    const update = () => {
+      rafId = 0
+      const max = document.documentElement.scrollHeight - window.innerHeight
+      bar.style.transform = `scaleX(${max > 0 ? Math.min(1, window.scrollY / max) : 0})`
+    }
+    const onScroll = () => {
+      if (!rafId) rafId = requestAnimationFrame(update)
+    }
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      cancelAnimationFrame(rafId)
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+    }
   }, [])
 
   // Seção ativa: a que cruza uma faixa estreita no meio da viewport.
@@ -123,7 +149,7 @@ export default function Navbar() {
         <div className="nav-shell">
           {/* Superfície de vidro: aparece ao rolar ou com o menu aberto */}
           <span className="nav-surface glass glass--dense" aria-hidden="true">
-            <span className="nav-progress"></span>
+            <span className="nav-progress" ref={progressRef}></span>
           </span>
 
           <a href="#hero" className="nav-logo" aria-label="Axon Stack — início">

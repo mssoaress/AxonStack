@@ -145,6 +145,7 @@
 .stack-visual {
   position: relative;
   height: calc(var(--row-h) * 4);
+  animation: float-soft 9s var(--ease-in-out) 2s infinite;
 }
 .stack-visual::before {
   /* brilho que "ilumina" a pilha por baixo */

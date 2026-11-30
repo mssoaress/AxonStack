@@ -1,0 +1,373 @@
+AXON STACK — IDENTIDADE VISUAL E VISÃO GERAL DO PROJETO
+=======================================================
+
+
+1. O QUE É O PROJETO
+--------------------
+
+A Axon Stack é uma empresa de tecnologia que desenvolve sistemas, sites e
+infraestrutura digital sob medida para empresas — do servidor ao software.
+
+O projeto é o site institucional da marca (axonstack.dev): uma página única,
+pensada como ferramenta de aquisição de clientes, que apresenta os serviços,
+a forma de trabalho e leva o visitante a pedir um orçamento.
+
+Serviços apresentados:
+  Software
+    - Sistemas, SaaS e Integrações
+    - Desenvolvimento de Sites
+  Infraestrutura
+    - Cloud Computing
+    - Infraestrutura de Servidores
+    - VPS e Hospedagem
+    - E-mail Corporativo
+
+Seções do site, na ordem:
+  Hero > Faixa de especialidades > Soluções > Projetos (aparece só com
+  projetos reais) > Sobre > Processo > Diferenciais > FAQ > Contato > Rodapé
+
+Canais de contato:
+  WhatsApp e telefone: (21) 99429-1884
+  E-mail: contato@axonstack.dev
+  Instagram: @axonstack.dev
+
+Base técnica: React 18 + Vite 7, HTML pré-renderizado (bom para SEO), sem
+backend. Hospedagem estática na Vercel.
+
+
+2. CONCEITO E POSICIONAMENTO
+----------------------------
+
+Conceito visual:
+  "Premium Digital Infrastructure — Engineered Experiences"
+
+Em uma frase:
+  Tecnologia de engenharia, com acabamento premium. Escura, precisa,
+  minimalista, com profundidade e um único ponto de luz: o laranja.
+
+Atributos da marca:
+  Engenharia · Arquitetura · Integração · Confiabilidade · Evolução contínua
+
+Posicionamento:
+  "A Axon Stack conecta software, infraestrutura e tecnologia para construir
+  soluções digitais completas."
+
+Tagline:
+  Software, Infraestrutura e Cloud
+
+Headline principal:
+  "Da infraestrutura à criação de sistemas."
+
+Tom de voz:
+  - Direto, técnico na medida certa, sem jargão desnecessário.
+  - Fala de benefícios para a empresa, não de ferramentas.
+  - Confiante, sem exagero: nada de promessas absolutas, métricas,
+    clientes ou garantias que não possam ser comprovados.
+  - Português do Brasil; termos em inglês só onde são de mercado
+    (SaaS, Cloud, Software Engineering).
+
+Referência estética: produtos Apple, plataformas SaaS sofisticadas e
+estúdios digitais de alto nível — como referência de acabamento, nunca de
+cópia de layout.
+
+
+3. LOGOTIPO
+-----------
+
+Símbolo:
+  Triângulo geométrico formado por segmentos que se encaixam, como camadas
+  e conexões de um sistema. Combina segmentos claros (branco) com segmentos
+  internos em laranja (#F96032).
+
+Logotipo (wordmark):
+  "AXON STACK" em caixa alta, traço fino e geométrico (estilo Megrim), com
+  espaçamento largo entre letras. Os "A" são desenhados como triângulos (Δ),
+  ecoando o símbolo.
+
+Versões disponíveis em public/img/:
+  - Horizontal (símbolo + nome) ........... axonstack-logo-horizontal
+  - Vertical (símbolo sobre o nome) ....... axonstack-logo-vertical
+  - Versões para fundo claro .............. *-fundo-claro (cinza #111111)
+  - Símbolo isolado ....................... axonstack-simbolo
+  - Símbolo branco / preto / fundo claro .. axonstack-simbolo-branco,
+                                            -preto, -fundo-claro
+  - Ícone com transparência para o site ... logo-icone (76 e 112 px)
+  - Favicons e ícones de app .............. favicon.svg/.ico/-32,
+                                            apple-touch-icon, icon-192,
+                                            icon-512, icon-maskable-512
+  Formatos: SVG (preferencial) e PNG.
+
+Uso:
+  - Fundo escuro: versão padrão (símbolo branco + laranja, nome #F4F2EE).
+  - Fundo claro: versões "fundo-claro".
+  - Não distorcer, não aplicar sombras ou contornos, não trocar as cores do
+    símbolo, não usar o nome em outra fonte.
+  - Recomendação: deixar respiro ao redor do logo de pelo menos a altura
+    do "A".
+
+
+4. PALETA DE CORES
+------------------
+
+Base escura (ocupa quase toda a superfície):
+  Preto profundo ......... #050506
+  Fundo do site .......... #060607
+  Grafite (cards) ........ #0D0E11
+  Carvão ................. #15171B
+  Carvão claro (hover) ... #1E2126
+
+Texto:
+  Branco suave ........... #F4F2EE   (títulos e texto principal)
+  Texto secundário ....... #F4F2EE com 70% de opacidade   (leitura)
+  Texto discreto ......... #F4F2EE com 55% de opacidade   (rótulos)
+  Texto sobre o laranja .. #140A04   (quase preto)
+
+Linhas e bordas:
+  Linha sutil ............ branco com 8% de opacidade
+  Linha forte ............ branco com 15% de opacidade
+
+Laranja tecnológico (cor de destaque):
+  Laranja principal ...... #E85002
+  Laranja claro .......... #FF6B1F
+  Laranja escuro ......... #B83F00
+  Laranja para textos .... #FF7A33   (texto pequeno sobre fundo escuro)
+  Laranja do símbolo ..... #F96032   (usado no logotipo)
+
+Gradientes:
+  Botão principal ........ #FF8A42 > #FF6B1F > #E85002   (135°)
+  Destaque em títulos .... #FFA36B > #FF6B1F > #E85002   (100°)
+
+Regra de ouro do laranja:
+  Usar em CTAs, estados ativos, indicadores, ícones, linhas de conexão,
+  brilhos e palavras-chave de títulos. Nunca em grandes superfícies.
+  A página é 90% escura; o laranja é a "luz" que guia o olhar.
+
+Observação: o logotipo usa #F96032 e a interface usa #E85002. São tons
+próximos; se quiser máxima consistência, vale padronizar um único laranja.
+
+
+5. TIPOGRAFIA
+-------------
+
+Títulos e interface de destaque: SPACE GROTESK
+  - Pesos usados: 500 (médio) e 600 (seminegrito).
+  - Espaçamento entre letras negativo (de -2,5% a -4,5%) nos títulos grandes.
+  - Entrelinha bem fechada nos títulos (0,96 a 1,05).
+  - Caráter: técnico, geométrico, preciso.
+
+Textos e formulários: INTER
+  - Pesos: 400 (texto), 500 (links e rótulos), 600 (botões).
+  - Entrelinha confortável: 1,65.
+
+Rótulos técnicos: FONTE MONOESPAÇADA DO SISTEMA
+  (SF Mono, Menlo, Consolas)
+  - Caixa alta, 11 a 12 px, espaçamento largo (16%).
+  - Usada em numeração (01, 02...), etiquetas de seção e legendas.
+
+Logotipo: MEGRIM
+  - Exclusiva da marca. Não usar em títulos ou textos corridos.
+
+Escala (mínimo no celular > máximo no desktop):
+  Título do hero ......... 42 px > 102 px
+  Títulos de seção (H2) .. 34 px > 66 px
+  Subtítulos (H3) ........ 20 px > 26 px
+  Texto de apoio (lead) .. 17 px > 21 px
+  Texto padrão ........... 16 px
+  Texto pequeno .......... 14 px
+  Rótulos ................ 11 a 12 px
+
+Destaque em títulos:
+  Uma expressão-chave por título recebe o gradiente laranja.
+  Ex.: "Da infraestrutura à criação de sistemas."
+       "Tecnologia completa, do servidor ao software."
+       "Seu próximo projeto começa com a arquitetura certa."
+
+
+6. FORMAS, ESPAÇO E PROFUNDIDADE
+--------------------------------
+
+Cantos arredondados:
+  6 px (chips) · 10 px · 14 px (campos, ícones) · 20 px (cards) ·
+  28 px (painéis, menu) · 36 px (bloco de contato) · pílula (botões, navbar)
+
+Espaçamento: escala de 4 em 4 px
+  4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96 · 128
+
+Largura máxima do conteúdo: 1240 px
+Respiro entre seções: 80 px (celular) a 152 px (desktop)
+
+Sombras: longas, suaves e escuras, para dar profundidade sem "sujar".
+Brilho laranja só em botões principais e em elementos ativos.
+
+Linhas finas (1 px, branco com baixa opacidade) separam e organizam tudo:
+grades técnicas, divisórias, bordas de cards.
+
+
+7. LIQUID GLASS (SUPERFÍCIES DE VIDRO)
+--------------------------------------
+
+Inspirado no Liquid Glass da Apple, adaptado para a web.
+
+Composição de cada superfície de vidro:
+  1. reflexo de luz difusa no canto superior;
+  2. brilho interno vertical (dá espessura);
+  3. tinta escura translúcida;
+  4. desfoque do que está atrás (10 a 28 px) + saturação;
+  5. borda com reflexo: mais clara no alto, com um toque laranja no canto
+     oposto;
+  6. fio de luz no topo e sombra fina na base.
+
+Três densidades:
+  Clara ... elementos pequenos sobre fundo calmo
+  Normal .. painéis
+  Densa ... navbar ao rolar, menu mobile
+
+Onde aparece: navbar, menu mobile, formulário de orçamento, botões
+secundários e pequenos elementos de interface.
+
+Regra: o vidro é usado com moderação. Sem suporte a desfoque, a superfície
+vira sólida e escura, mantendo a leitura.
+
+
+8. COMPONENTES DE INTERFACE
+---------------------------
+
+Botões (formato pílula, altura de 40, 48 ou 56 px):
+  - Principal: gradiente laranja, texto quase preto, brilho laranja.
+    Ex.: "Solicitar orçamento".
+  - Secundário: vidro, texto branco suave.
+    Ex.: "Explorar soluções".
+  - Terciário: só texto.
+  - Ao passar o mouse, a seta avança; ao clicar, o botão "afunda"
+    levemente (97%).
+
+Links de texto: seta + sublinhado que cresce no hover.
+
+Etiquetas (badges): pílula com borda fina; versão laranja para categoria
+ou status. Ponto laranja pulsante como indicador de "ativo".
+
+Cards: grafite com borda sutil e brilho interno. No hover, sobem 4 px, a
+borda clareia e um brilho laranja acompanha o mouse.
+
+Ícones: traço fino (1,5 px), geométricos, em laranja dentro de um
+"ladrilho" quadrado com cantos arredondados e fundo de vidro.
+
+Numeração: 01, 02, 03... em fonte monoespaçada laranja, usada em seções,
+etapas do processo, menu e FAQ.
+
+Rótulo de seção (eyebrow): "01 —— SOLUÇÕES" em monoespaçada, caixa alta,
+com o número em laranja e um traço que se dissolve.
+
+
+9. GRAFISMOS E LINGUAGEM VISUAL
+-------------------------------
+
+O nome "Axon" vem do axônio, a fibra que conecta neurônios. A linguagem
+visual gira em torno de conexão, camadas e sistemas:
+
+  - Rede neural de fundo: pontos brancos e laranjas ligados por linhas
+    finas, em movimento lento, atrás de toda a página.
+  - Ondas de luz no hero: linhas finas brancas e laranjas ondulando.
+  - Diagrama da stack (hero): quatro camadas isométricas empilhadas
+    (Infraestrutura > Cloud > Presença digital > Aplicações), atravessadas
+    por um feixe laranja com um pulso de dados subindo. A camada do topo
+    brilha em laranja.
+  - Axônio: linha contínua com nós circulares ligando os pilares da marca.
+  - Grade técnica: malha fina de linhas, como uma planta de engenharia, em
+    cards e painéis.
+  - Cantoneiras de seleção (estilo CAD) ao passar o mouse.
+  - Núcleo hexagonal animado no centro dos diferenciais, ligado por linhas
+    tracejadas.
+  - Linha do tempo com marcadores circulares que acendem em laranja.
+  - Logotipo gigante "AXON STACK" no rodapé, em gradiente que desaparece.
+
+Nos materiais de redes sociais, a marca também usa fluxos de luz laranja
+sobre fundo preto (efeito de fibra óptica).
+
+
+10. MOVIMENTO
+-------------
+
+Princípios: suave, preciso, com propósito. Nada anima sem motivo.
+
+  - Entrada das seções: surgem de baixo (32 px) com fade, em sequência.
+  - Curva padrão: desacelera no final (sensação de "pousar").
+  - Durações: 160 ms (cliques), 260 ms (hover), 520 ms (painéis),
+    900 ms (entradas).
+  - Loops contínuos só onde comunicam algo: pulso de dados, rede neural,
+    faixa de especialidades.
+  - Barra de progresso de leitura na navbar e linha do processo que se
+    preenche conforme a rolagem.
+  - Com "reduzir movimento" ativado no sistema, todas as animações param.
+
+
+11. LAYOUT
+----------
+
+  - Composição editorial e assimétrica (ex.: texto à esquerda, diagrama à
+    direita no hero).
+  - Grade de 12 colunas, com cards de tamanhos diferentes (estilo bento).
+  - Muito espaço vazio: o escuro é parte do design.
+  - Mobile projetado à parte: menu flutuante de vidro, botões de largura
+    total, uma coluna, alvos de toque com no mínimo 44 px.
+  - Pontos de quebra: 480 · 768 · 1024 · 1280 · 1536 px.
+
+
+12. ACESSIBILIDADE (FAZ PARTE DA IDENTIDADE)
+--------------------------------------------
+
+  - Contraste: texto principal cerca de 18:1, secundário 9:1, rótulos 5,6:1
+    e texto sobre laranja no mínimo 5:1.
+  - Foco visível: contorno laranja de 2 px.
+  - Estados ativos nunca dependem só da cor (usam fundo, ponto e cor).
+  - Navegação completa por teclado e leitor de tela.
+
+
+13. MENSAGENS E CHAMADAS
+------------------------
+
+  Eyebrow do hero ... SOFTWARE · INFRAESTRUTURA · CLOUD
+  Headline .......... Da infraestrutura à criação de sistemas.
+  Subtítulo ......... Desenvolvemos sistemas, sites e infraestrutura digital
+                      sob medida para empresas que precisam de tecnologia
+                      confiável para crescer.
+  CTA principal ..... Solicitar orçamento
+  CTA secundário .... Explorar soluções
+  CTA por serviço ... Conversar sobre este serviço
+  CTA final ......... Seu próximo projeto começa com a arquitetura certa.
+                      Conversar com a Axon Stack
+  Assinatura ........ Do servidor ao software.
+
+  Especialidades (faixa animada):
+  Software Engineering · Web Development · SaaS · Cloud Computing ·
+  Server Infrastructure · Automation · Digital Solutions
+
+
+14. FAZER / EVITAR
+------------------
+
+  FAZER
+  - Fundo escuro, muito respiro, laranja só como destaque.
+  - Space Grotesk nos títulos, Inter nos textos, Megrim só no logo.
+  - Uma palavra-chave em laranja por título.
+  - Linhas finas, grades técnicas e conexões como grafismo.
+  - Vidro em poucos elementos, com propósito.
+
+  EVITAR
+  - Grandes áreas laranja ou fundos claros nas peças principais.
+  - Títulos finos demais (a Megrim não é fonte de título).
+  - Excesso de efeitos, brilhos ou animações simultâneas.
+  - Fotos genéricas de banco de imagens.
+  - Clientes, números, depoimentos ou certificações que não sejam reais.
+
+
+15. ARQUIVOS DE REFERÊNCIA
+--------------------------
+
+  Logos e ícones ......... public/img/
+  Imagem de compartilhamento (1200x630) .. public/img/og-image.jpg
+  Capas: LinkedIn (1584x396), X/Twitter (1500x500),
+         fundo de videochamada (1920x1080) .... public/img/
+  Tokens do design system (valores exatos) .... src/styles/tokens.css
+  Componentes visuais ......................... src/styles/components.css
+  Documentação técnica ........................ README.md

@@ -228,6 +228,11 @@
     inset 0 -1px 0 rgb(0 0 0 / 0.18),
     var(--shadow-accent);
 }
+.btn:focus-visible {
+  box-shadow:
+    0 0 0 5px rgb(255 107 31 / 0.18),
+    0 0 24px -4px var(--color-accent-glow);
+}
 .btn-primary:focus-visible {
   outline-color: var(--color-white);
 }
